@@ -1496,3 +1496,147 @@ footer.site-footer .footer-links-cols { display: grid; grid-template-columns: 1f
   font-weight: 500;
   margin-top: auto;
 }
+
+/* ===== Laser pricing tables ===== */
+.laser-price-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .88rem;
+  margin: 1.6em 0;
+}
+.laser-price-table caption {
+  text-align: left;
+  font-size: .68rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  padding-bottom: .6em;
+}
+.laser-price-table th {
+  text-align: right;
+  font-size: .7rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  font-weight: 600;
+  padding: .5em .8em;
+  border-bottom: 1px solid var(--line);
+}
+.laser-price-table th:first-child { text-align: left; }
+.laser-price-table td {
+  padding: .65em .8em;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  text-align: right;
+}
+.laser-price-table td:first-child { text-align: left; }
+.laser-price-table tr:last-child td { border-bottom: none; }
+.laser-price-table tr:hover td { background: var(--cream-light); }
+.laser-price-table .collection-price { color: var(--gold); font-weight: 600; }
+.laser-price-note {
+  font-size: .78rem;
+  color: var(--gold);
+  letter-spacing: .03em;
+  margin-bottom: 2em;
+  font-style: italic;
+}
+
+/* ===== Signature Collection cards ===== */
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+  margin-top: 2rem;
+}
+@media (max-width: 1000px) { .collection-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 540px)  { .collection-grid { grid-template-columns: 1fr; } }
+
+.collection-card {
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold-light);
+  border-radius: 4px;
+  padding: 1.8rem 1.6rem 1.6rem;
+  background: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+}
+.collection-card.featured {
+  border-color: var(--gold);
+  border-top-color: var(--gold);
+  background: #fdf9f4;
+}
+.collection-card .col-eyebrow {
+  display: block;
+  font-size: .64rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 700;
+  margin-bottom: .3rem;
+}
+.collection-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+  margin: 0 0 .4rem;
+}
+.collection-card .col-areas {
+  font-size: .8rem;
+  color: var(--gold-light);
+  margin-bottom: .6rem;
+}
+.collection-card > p {
+  font-size: .85rem;
+  line-height: 1.55;
+  color: var(--ink);
+  flex: 1;
+  margin: 0 0 1rem;
+}
+.collection-price-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+  padding-top: .9rem;
+  flex-wrap: wrap;
+}
+.col-price-single { font-size: .82rem; color: var(--ink); }
+.col-price-series {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+.col-price-label {
+  font-size: .68rem;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  display: block;
+  margin-bottom: .1em;
+}
+
+/* ===== Laser disclaimer ===== */
+.laser-disclaimer {
+  background: var(--cream-light);
+  border-left: 3px solid var(--gold-light);
+  border-radius: 2px;
+  padding: 1em 1.3em;
+  font-size: .82rem;
+  color: var(--ink);
+  line-height: 1.55;
+  margin: 1.5em 0;
+}
+
+/* ===== Consultation CTA inline band ===== */
+.consult-cta-inline {
+  background: var(--ink);
+  padding: 3.5rem 0;
+  text-align: center;
+}
+.consult-cta-inline .eyebrow { color: #ffd580; }
+.consult-cta-inline h2 { color: var(--cream-light); margin-bottom: .5em; }
+.consult-cta-inline p { color: rgba(247,243,238,.72); max-width: 520px; margin: 0 auto 1.6em; font-size: .93rem; line-height: 1.65; }
+.consult-cta-btns { display: flex; gap: 1em; justify-content: center; flex-wrap: wrap; }
