@@ -1445,3 +1445,54 @@ footer.site-footer .footer-links-cols { display: grid; grid-template-columns: 1f
   padding-bottom: 1px;
 }
 .rev-cta:hover { color: var(--maroon); border-color: var(--maroon); }
+
+/* ===== Find Your Treatment — concern cards ===== */
+.find-treatment-section { background: var(--cream-light); }
+.concern-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 2em 1.6em 1.8em;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color .25s ease, box-shadow .25s ease, transform .2s ease;
+}
+.concern-card::after { content: none !important; }
+.concern-card:hover {
+  border-color: var(--gold);
+  box-shadow: 0 8px 32px rgba(43,43,43,.12);
+  transform: translateY(-3px);
+}
+.concern-icon { font-size: 1.1rem; color: var(--gold); margin-bottom: .75em; display: block; }
+.concern-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  margin: 0 0 .6em;
+  color: var(--ink-soft);
+  line-height: 1.3;
+}
+.concern-card > p { font-size: .88rem; line-height: 1.55; margin: 0 0 1.3em; flex: 1; }
+.concern-match {
+  border-top: 1px solid var(--line);
+  padding-top: 1em;
+  margin-bottom: 1em;
+}
+.concern-match .eyebrow { font-size: .67rem; letter-spacing: .1em; margin-bottom: .2em; display: block; }
+.concern-match strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: .98rem;
+  color: var(--ink-soft);
+  margin-bottom: .2em;
+}
+.concern-price { font-size: .78rem; color: var(--gold); letter-spacing: .04em; }
+.concern-cta {
+  font-size: .75rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  margin-top: auto;
+}
