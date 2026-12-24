@@ -445,8 +445,25 @@ nav.main-nav a:hover { color: var(--gold-light); }
   .nav-dropdown { position: static; width: 100%; display: block; }
   .nav-dropdown > a::after { content: ' ▾'; font-size: .75em; opacity: .7; transition: transform .25s ease; }
   .nav-dropdown.open > a::after { content: ' ▴'; }
-  .nav-dropdown-menu { display: none; background: rgba(90,80,70,.07); }
+  /* Reset the desktop flyout positioning (absolute / centered / shadowed) so
+     the menu sits in the normal flow directly under its Treatments link
+     instead of dropping to the bottom of the whole drawer. */
+  .nav-dropdown-menu {
+    display: none;
+    position: static;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    border-top: 0;
+    box-shadow: none;
+    background: rgba(90,80,70,.07);
+  }
   .nav-dropdown-menu.open { display: block; }
+  /* Desktop hover rule would otherwise pop the menu open on touch taps. */
+  .nav-dropdown:hover .nav-dropdown-menu:not(.open) { display: none; }
   .nav-dropdown-menu a {
     padding-left: 42px;
     font-size: .78rem;
