@@ -34,22 +34,22 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // Mobile treatments dropdown accordion
-  var navDropdown = document.querySelector('.nav-dropdown');
-  var navDropdownMenu = document.querySelector('.nav-dropdown-menu');
-  if (navDropdown && navDropdownMenu) {
+  // Wires every dropdown (Treatments, Post Care, Concerns), each toggling
+  // its own menu, so tapping a label opens the list right beneath it.
+  document.querySelectorAll('.nav-dropdown').forEach(function (navDropdown) {
+    var navDropdownMenu = navDropdown.querySelector('.nav-dropdown-menu');
     var dropdownToggle = navDropdown.querySelector(':scope > a');
-    if (dropdownToggle) {
-      dropdownToggle.addEventListener('click', function (e) {
-        // Only intercept on mobile (menu-toggle visible)
-        var toggle = document.querySelector('.menu-toggle');
-        if (toggle && getComputedStyle(toggle).display !== 'none') {
-          e.preventDefault();
-          navDropdown.classList.toggle('open');
-          navDropdownMenu.classList.toggle('open');
-        }
-      });
-    }
-  }
+    if (!navDropdownMenu || !dropdownToggle) return;
+    dropdownToggle.addEventListener('click', function (e) {
+      // Only intercept on mobile (menu-toggle visible)
+      var mobileToggle = document.querySelector('.menu-toggle');
+      if (mobileToggle && getComputedStyle(mobileToggle).display !== 'none') {
+        e.preventDefault();
+        navDropdown.classList.toggle('open');
+        navDropdownMenu.classList.toggle('open');
+      }
+    });
+  });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && nav && nav.classList.contains('open')) {
       closeMenu();
